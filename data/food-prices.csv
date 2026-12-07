@@ -1,0 +1,577 @@
+week_ending,city,item,unit,price_rs
+2026-08-06,Karachi,Cooking oil,5 litre tin,3061.35
+2026-08-06,Karachi,Eggs (farm),1 dozen,275.41
+2026-08-06,Karachi,Milk (fresh),1 litre,240
+2026-08-06,Karachi,Onions,1 kg,124.02
+2026-08-06,Karachi,Rice (IRRI-6/9),1 kg,174.84
+2026-08-06,Karachi,Sugar,1 kg,149.37
+2026-08-06,Karachi,Tomatoes,1 kg,217.43
+2026-08-06,Karachi,Wheat flour,20 kg bag,2873.39
+2026-08-06,Lahore,Cooking oil,5 litre tin,3065
+2026-08-06,Lahore,Eggs (farm),1 dozen,268
+2026-08-06,Lahore,Milk (fresh),1 litre,212.32
+2026-08-06,Lahore,Onions,1 kg,146.98
+2026-08-06,Lahore,Rice (IRRI-6/9),1 kg,
+2026-08-06,Lahore,Sugar,1 kg,149.28
+2026-08-06,Lahore,Tomatoes,1 kg,283.62
+2026-08-06,Lahore,Wheat flour,20 kg bag,2266.54
+2026-08-06,Islamabad,Cooking oil,5 litre tin,3090
+2026-08-06,Islamabad,Eggs (farm),1 dozen,271.65
+2026-08-06,Islamabad,Milk (fresh),1 litre,250.66
+2026-08-06,Islamabad,Onions,1 kg,143.74
+2026-08-06,Islamabad,Rice (IRRI-6/9),1 kg,178.64
+2026-08-06,Islamabad,Sugar,1 kg,150
+2026-08-06,Islamabad,Tomatoes,1 kg,335
+2026-08-06,Islamabad,Wheat flour,20 kg bag,3085.42
+2026-08-06,Peshawar,Cooking oil,5 litre tin,3090
+2026-08-06,Peshawar,Eggs (farm),1 dozen,276.5
+2026-08-06,Peshawar,Milk (fresh),1 litre,265.25
+2026-08-06,Peshawar,Onions,1 kg,142.08
+2026-08-06,Peshawar,Rice (IRRI-6/9),1 kg,130
+2026-08-06,Peshawar,Sugar,1 kg,152.69
+2026-08-06,Peshawar,Tomatoes,1 kg,298.12
+2026-08-06,Peshawar,Wheat flour,20 kg bag,2939.04
+2026-08-06,Quetta,Cooking oil,5 litre tin,3065
+2026-08-06,Quetta,Eggs (farm),1 dozen,262.41
+2026-08-06,Quetta,Milk (fresh),1 litre,220
+2026-08-06,Quetta,Onions,1 kg,84.46
+2026-08-06,Quetta,Rice (IRRI-6/9),1 kg,169.88
+2026-08-06,Quetta,Sugar,1 kg,149.49
+2026-08-06,Quetta,Tomatoes,1 kg,184.75
+2026-08-06,Quetta,Wheat flour,20 kg bag,2739.99
+2026-08-06,Multan,Cooking oil,5 litre tin,3065
+2026-08-06,Multan,Eggs (farm),1 dozen,247.74
+2026-08-06,Multan,Milk (fresh),1 litre,205.5
+2026-08-06,Multan,Onions,1 kg,121.07
+2026-08-06,Multan,Rice (IRRI-6/9),1 kg,140.92
+2026-08-06,Multan,Sugar,1 kg,149.78
+2026-08-06,Multan,Tomatoes,1 kg,236.43
+2026-08-06,Multan,Wheat flour,20 kg bag,2358.44
+2026-08-13,Karachi,Cooking oil,5 litre tin,3062.57
+2026-08-13,Karachi,Eggs (farm),1 dozen,277.09
+2026-08-13,Karachi,Milk (fresh),1 litre,240
+2026-08-13,Karachi,Onions,1 kg,136.4
+2026-08-13,Karachi,Rice (IRRI-6/9),1 kg,174.84
+2026-08-13,Karachi,Sugar,1 kg,149.21
+2026-08-13,Karachi,Tomatoes,1 kg,243.08
+2026-08-13,Karachi,Wheat flour,20 kg bag,2885.63
+2026-08-13,Lahore,Cooking oil,5 litre tin,3065
+2026-08-13,Lahore,Eggs (farm),1 dozen,268
+2026-08-13,Lahore,Milk (fresh),1 litre,212.32
+2026-08-13,Lahore,Onions,1 kg,166.52
+2026-08-13,Lahore,Rice (IRRI-6/9),1 kg,
+2026-08-13,Lahore,Sugar,1 kg,149.28
+2026-08-13,Lahore,Tomatoes,1 kg,242.64
+2026-08-13,Lahore,Wheat flour,20 kg bag,2266.54
+2026-08-13,Islamabad,Cooking oil,5 litre tin,3090
+2026-08-13,Islamabad,Eggs (farm),1 dozen,271.65
+2026-08-13,Islamabad,Milk (fresh),1 litre,250.66
+2026-08-13,Islamabad,Onions,1 kg,201.55
+2026-08-13,Islamabad,Rice (IRRI-6/9),1 kg,178.64
+2026-08-13,Islamabad,Sugar,1 kg,150
+2026-08-13,Islamabad,Tomatoes,1 kg,301.39
+2026-08-13,Islamabad,Wheat flour,20 kg bag,3085.42
+2026-08-13,Peshawar,Cooking oil,5 litre tin,3090
+2026-08-13,Peshawar,Eggs (farm),1 dozen,273.16
+2026-08-13,Peshawar,Milk (fresh),1 litre,265.25
+2026-08-13,Peshawar,Onions,1 kg,159.86
+2026-08-13,Peshawar,Rice (IRRI-6/9),1 kg,130
+2026-08-13,Peshawar,Sugar,1 kg,152.69
+2026-08-13,Peshawar,Tomatoes,1 kg,299.45
+2026-08-13,Peshawar,Wheat flour,20 kg bag,2917.7
+2026-08-13,Quetta,Cooking oil,5 litre tin,3065
+2026-08-13,Quetta,Eggs (farm),1 dozen,267.41
+2026-08-13,Quetta,Milk (fresh),1 litre,220
+2026-08-13,Quetta,Onions,1 kg,144.68
+2026-08-13,Quetta,Rice (IRRI-6/9),1 kg,169.88
+2026-08-13,Quetta,Sugar,1 kg,148.49
+2026-08-13,Quetta,Tomatoes,1 kg,164.72
+2026-08-13,Quetta,Wheat flour,20 kg bag,2709.99
+2026-08-13,Multan,Cooking oil,5 litre tin,3065
+2026-08-13,Multan,Eggs (farm),1 dozen,247.74
+2026-08-13,Multan,Milk (fresh),1 litre,205.5
+2026-08-13,Multan,Onions,1 kg,141.08
+2026-08-13,Multan,Rice (IRRI-6/9),1 kg,140.92
+2026-08-13,Multan,Sugar,1 kg,149.78
+2026-08-13,Multan,Tomatoes,1 kg,208.65
+2026-08-13,Multan,Wheat flour,20 kg bag,2358.44
+2026-08-20,Karachi,Cooking oil,5 litre tin,3065
+2026-08-20,Karachi,Eggs (farm),1 dozen,256.34
+2026-08-20,Karachi,Milk (fresh),1 litre,240
+2026-08-20,Karachi,Onions,1 kg,151.91
+2026-08-20,Karachi,Rice (IRRI-6/9),1 kg,174.84
+2026-08-20,Karachi,Sugar,1 kg,148.91
+2026-08-20,Karachi,Tomatoes,1 kg,215.53
+2026-08-20,Karachi,Wheat flour,20 kg bag,2892.63
+2026-08-20,Lahore,Cooking oil,5 litre tin,3065
+2026-08-20,Lahore,Eggs (farm),1 dozen,236
+2026-08-20,Lahore,Milk (fresh),1 litre,212.79
+2026-08-20,Lahore,Onions,1 kg,197.07
+2026-08-20,Lahore,Rice (IRRI-6/9),1 kg,
+2026-08-20,Lahore,Sugar,1 kg,148.31
+2026-08-20,Lahore,Tomatoes,1 kg,251.75
+2026-08-20,Lahore,Wheat flour,20 kg bag,2268.92
+2026-08-20,Islamabad,Cooking oil,5 litre tin,3090
+2026-08-20,Islamabad,Eggs (farm),1 dozen,246.72
+2026-08-20,Islamabad,Milk (fresh),1 litre,250.66
+2026-08-20,Islamabad,Onions,1 kg,216.47
+2026-08-20,Islamabad,Rice (IRRI-6/9),1 kg,178.64
+2026-08-20,Islamabad,Sugar,1 kg,150
+2026-08-20,Islamabad,Tomatoes,1 kg,300.44
+2026-08-20,Islamabad,Wheat flour,20 kg bag,3085.42
+2026-08-20,Peshawar,Cooking oil,5 litre tin,3090
+2026-08-20,Peshawar,Eggs (farm),1 dozen,259.73
+2026-08-20,Peshawar,Milk (fresh),1 litre,266.46
+2026-08-20,Peshawar,Onions,1 kg,197.67
+2026-08-20,Peshawar,Rice (IRRI-6/9),1 kg,130
+2026-08-20,Peshawar,Sugar,1 kg,152.69
+2026-08-20,Peshawar,Tomatoes,1 kg,288.72
+2026-08-20,Peshawar,Wheat flour,20 kg bag,2906.91
+2026-08-20,Quetta,Cooking oil,5 litre tin,3065
+2026-08-20,Quetta,Eggs (farm),1 dozen,267.41
+2026-08-20,Quetta,Milk (fresh),1 litre,220
+2026-08-20,Quetta,Onions,1 kg,134.66
+2026-08-20,Quetta,Rice (IRRI-6/9),1 kg,169.88
+2026-08-20,Quetta,Sugar,1 kg,147.5
+2026-08-20,Quetta,Tomatoes,1 kg,154.7
+2026-08-20,Quetta,Wheat flour,20 kg bag,2729.99
+2026-08-20,Multan,Cooking oil,5 litre tin,3065
+2026-08-20,Multan,Eggs (farm),1 dozen,235.5
+2026-08-20,Multan,Milk (fresh),1 litre,209.95
+2026-08-20,Multan,Onions,1 kg,161.01
+2026-08-20,Multan,Rice (IRRI-6/9),1 kg,140.92
+2026-08-20,Multan,Sugar,1 kg,149.78
+2026-08-20,Multan,Tomatoes,1 kg,202.13
+2026-08-20,Multan,Wheat flour,20 kg bag,2358.44
+2026-08-27,Karachi,Cooking oil,5 litre tin,3065
+2026-08-27,Karachi,Eggs (farm),1 dozen,258.39
+2026-08-27,Karachi,Milk (fresh),1 litre,240
+2026-08-27,Karachi,Onions,1 kg,155.74
+2026-08-27,Karachi,Rice (IRRI-6/9),1 kg,175.15
+2026-08-27,Karachi,Sugar,1 kg,148.76
+2026-08-27,Karachi,Tomatoes,1 kg,187.1
+2026-08-27,Karachi,Wheat flour,20 kg bag,3019.15
+2026-08-27,Lahore,Cooking oil,5 litre tin,3065
+2026-08-27,Lahore,Eggs (farm),1 dozen,241
+2026-08-27,Lahore,Milk (fresh),1 litre,212.79
+2026-08-27,Lahore,Onions,1 kg,191.58
+2026-08-27,Lahore,Rice (IRRI-6/9),1 kg,
+2026-08-27,Lahore,Sugar,1 kg,148.31
+2026-08-27,Lahore,Tomatoes,1 kg,201.71
+2026-08-27,Lahore,Wheat flour,20 kg bag,2268.92
+2026-08-27,Islamabad,Cooking oil,5 litre tin,3090
+2026-08-27,Islamabad,Eggs (farm),1 dozen,249.95
+2026-08-27,Islamabad,Milk (fresh),1 litre,250.66
+2026-08-27,Islamabad,Onions,1 kg,225.48
+2026-08-27,Islamabad,Rice (IRRI-6/9),1 kg,178.64
+2026-08-27,Islamabad,Sugar,1 kg,150
+2026-08-27,Islamabad,Tomatoes,1 kg,260.6
+2026-08-27,Islamabad,Wheat flour,20 kg bag,3047.64
+2026-08-27,Peshawar,Cooking oil,5 litre tin,3090
+2026-08-27,Peshawar,Eggs (farm),1 dozen,263.16
+2026-08-27,Peshawar,Milk (fresh),1 litre,266.46
+2026-08-27,Peshawar,Onions,1 kg,195.37
+2026-08-27,Peshawar,Rice (IRRI-6/9),1 kg,130
+2026-08-27,Peshawar,Sugar,1 kg,152.69
+2026-08-27,Peshawar,Tomatoes,1 kg,194.26
+2026-08-27,Peshawar,Wheat flour,20 kg bag,2912.35
+2026-08-27,Quetta,Cooking oil,5 litre tin,3090
+2026-08-27,Quetta,Eggs (farm),1 dozen,254.82
+2026-08-27,Quetta,Milk (fresh),1 litre,220
+2026-08-27,Quetta,Onions,1 kg,114.6
+2026-08-27,Quetta,Rice (IRRI-6/9),1 kg,159.87
+2026-08-27,Quetta,Sugar,1 kg,147.5
+2026-08-27,Quetta,Tomatoes,1 kg,144.68
+2026-08-27,Quetta,Wheat flour,20 kg bag,2839.99
+2026-08-27,Multan,Cooking oil,5 litre tin,3065
+2026-08-27,Multan,Eggs (farm),1 dozen,235.5
+2026-08-27,Multan,Milk (fresh),1 litre,209.95
+2026-08-27,Multan,Onions,1 kg,161.01
+2026-08-27,Multan,Rice (IRRI-6/9),1 kg,140.92
+2026-08-27,Multan,Sugar,1 kg,149.78
+2026-08-27,Multan,Tomatoes,1 kg,154.36
+2026-08-27,Multan,Wheat flour,20 kg bag,2358.44
+2026-09-03,Karachi,Cooking oil,5 litre tin,3065
+2026-09-03,Karachi,Eggs (farm),1 dozen,258.1
+2026-09-03,Karachi,Milk (fresh),1 litre,240
+2026-09-03,Karachi,Onions,1 kg,201.1
+2026-09-03,Karachi,Rice (IRRI-6/9),1 kg,175.45
+2026-09-03,Karachi,Sugar,1 kg,148.76
+2026-09-03,Karachi,Tomatoes,1 kg,207.01
+2026-09-03,Karachi,Wheat flour,20 kg bag,3037.11
+2026-09-03,Lahore,Cooking oil,5 litre tin,3090
+2026-09-03,Lahore,Eggs (farm),1 dozen,241
+2026-09-03,Lahore,Milk (fresh),1 litre,212.79
+2026-09-03,Lahore,Onions,1 kg,225.08
+2026-09-03,Lahore,Rice (IRRI-6/9),1 kg,
+2026-09-03,Lahore,Sugar,1 kg,148.31
+2026-09-03,Lahore,Tomatoes,1 kg,231.73
+2026-09-03,Lahore,Wheat flour,20 kg bag,2268.92
+2026-09-03,Islamabad,Cooking oil,5 litre tin,3090
+2026-09-03,Islamabad,Eggs (farm),1 dozen,249.95
+2026-09-03,Islamabad,Milk (fresh),1 litre,250.66
+2026-09-03,Islamabad,Onions,1 kg,252.97
+2026-09-03,Islamabad,Rice (IRRI-6/9),1 kg,178.64
+2026-09-03,Islamabad,Sugar,1 kg,150
+2026-09-03,Islamabad,Tomatoes,1 kg,249.67
+2026-09-03,Islamabad,Wheat flour,20 kg bag,3014.34
+2026-09-03,Peshawar,Cooking oil,5 litre tin,3090
+2026-09-03,Peshawar,Eggs (farm),1 dozen,259.87
+2026-09-03,Peshawar,Milk (fresh),1 litre,266.46
+2026-09-03,Peshawar,Onions,1 kg,245.51
+2026-09-03,Peshawar,Rice (IRRI-6/9),1 kg,130
+2026-09-03,Peshawar,Sugar,1 kg,149.95
+2026-09-03,Peshawar,Tomatoes,1 kg,239.67
+2026-09-03,Peshawar,Wheat flour,20 kg bag,2874.52
+2026-09-03,Quetta,Cooking oil,5 litre tin,3090
+2026-09-03,Quetta,Eggs (farm),1 dozen,254.82
+2026-09-03,Quetta,Milk (fresh),1 litre,220
+2026-09-03,Quetta,Onions,1 kg,184.75
+2026-09-03,Quetta,Rice (IRRI-6/9),1 kg,159.87
+2026-09-03,Quetta,Sugar,1 kg,147.5
+2026-09-03,Quetta,Tomatoes,1 kg,134.66
+2026-09-03,Quetta,Wheat flour,20 kg bag,2939.99
+2026-09-03,Multan,Cooking oil,5 litre tin,3065
+2026-09-03,Multan,Eggs (farm),1 dozen,231.04
+2026-09-03,Multan,Milk (fresh),1 litre,209.95
+2026-09-03,Multan,Onions,1 kg,197.67
+2026-09-03,Multan,Rice (IRRI-6/9),1 kg,140.92
+2026-09-03,Multan,Sugar,1 kg,147.76
+2026-09-03,Multan,Tomatoes,1 kg,178.37
+2026-09-03,Multan,Wheat flour,20 kg bag,2358.44
+2026-09-10,Karachi,Cooking oil,5 litre tin,3065
+2026-09-10,Karachi,Eggs (farm),1 dozen,257.8
+2026-09-10,Karachi,Milk (fresh),1 litre,240
+2026-09-10,Karachi,Onions,1 kg,189.14
+2026-09-10,Karachi,Rice (IRRI-6/9),1 kg,175.45
+2026-09-10,Karachi,Sugar,1 kg,148.61
+2026-09-10,Karachi,Tomatoes,1 kg,168.15
+2026-09-10,Karachi,Wheat flour,20 kg bag,3044.63
+2026-09-10,Lahore,Cooking oil,5 litre tin,3090
+2026-09-10,Lahore,Eggs (farm),1 dozen,242
+2026-09-10,Lahore,Milk (fresh),1 litre,212.79
+2026-09-10,Lahore,Onions,1 kg,225.08
+2026-09-10,Lahore,Rice (IRRI-6/9),1 kg,
+2026-09-10,Lahore,Sugar,1 kg,148.31
+2026-09-10,Lahore,Tomatoes,1 kg,212.17
+2026-09-10,Lahore,Wheat flour,20 kg bag,2268.92
+2026-09-10,Islamabad,Cooking oil,5 litre tin,3090
+2026-09-10,Islamabad,Eggs (farm),1 dozen,250.37
+2026-09-10,Islamabad,Milk (fresh),1 litre,250.66
+2026-09-10,Islamabad,Onions,1 kg,238.44
+2026-09-10,Islamabad,Rice (IRRI-6/9),1 kg,178.64
+2026-09-10,Islamabad,Sugar,1 kg,150
+2026-09-10,Islamabad,Tomatoes,1 kg,236.27
+2026-09-10,Islamabad,Wheat flour,20 kg bag,3005.43
+2026-09-10,Peshawar,Cooking oil,5 litre tin,3090
+2026-09-10,Peshawar,Eggs (farm),1 dozen,259.87
+2026-09-10,Peshawar,Milk (fresh),1 litre,266.46
+2026-09-10,Peshawar,Onions,1 kg,238.54
+2026-09-10,Peshawar,Rice (IRRI-6/9),1 kg,130
+2026-09-10,Peshawar,Sugar,1 kg,149.95
+2026-09-10,Peshawar,Tomatoes,1 kg,217.23
+2026-09-10,Peshawar,Wheat flour,20 kg bag,2874.52
+2026-09-10,Quetta,Cooking oil,5 litre tin,3090
+2026-09-10,Quetta,Eggs (farm),1 dozen,254.82
+2026-09-10,Quetta,Milk (fresh),1 litre,220
+2026-09-10,Quetta,Onions,1 kg,174.74
+2026-09-10,Quetta,Rice (IRRI-6/9),1 kg,159.87
+2026-09-10,Quetta,Sugar,1 kg,145.5
+2026-09-10,Quetta,Tomatoes,1 kg,144.68
+2026-09-10,Quetta,Wheat flour,20 kg bag,2969.99
+2026-09-10,Multan,Cooking oil,5 litre tin,3090
+2026-09-10,Multan,Eggs (farm),1 dozen,225.5
+2026-09-10,Multan,Milk (fresh),1 litre,209.95
+2026-09-10,Multan,Onions,1 kg,208.65
+2026-09-10,Multan,Rice (IRRI-6/9),1 kg,140.92
+2026-09-10,Multan,Sugar,1 kg,141.1
+2026-09-10,Multan,Tomatoes,1 kg,204.28
+2026-09-10,Multan,Wheat flour,20 kg bag,2358.44
+2026-09-17,Karachi,Cooking oil,5 litre tin,3090
+2026-09-17,Karachi,Eggs (farm),1 dozen,260.72
+2026-09-17,Karachi,Milk (fresh),1 litre,240
+2026-09-17,Karachi,Onions,1 kg,186.09
+2026-09-17,Karachi,Rice (IRRI-6/9),1 kg,175.45
+2026-09-17,Karachi,Sugar,1 kg,148.31
+2026-09-17,Karachi,Tomatoes,1 kg,166.43
+2026-09-17,Karachi,Wheat flour,20 kg bag,3065.88
+2026-09-17,Lahore,Cooking oil,5 litre tin,3090
+2026-09-17,Lahore,Eggs (farm),1 dozen,251
+2026-09-17,Lahore,Milk (fresh),1 litre,212.79
+2026-09-17,Lahore,Onions,1 kg,205.06
+2026-09-17,Lahore,Rice (IRRI-6/9),1 kg,
+2026-09-17,Lahore,Sugar,1 kg,148.31
+2026-09-17,Lahore,Tomatoes,1 kg,203.6
+2026-09-17,Lahore,Wheat flour,20 kg bag,2218.86
+2026-09-17,Islamabad,Cooking oil,5 litre tin,3090
+2026-09-17,Islamabad,Eggs (farm),1 dozen,257.49
+2026-09-17,Islamabad,Milk (fresh),1 litre,250.66
+2026-09-17,Islamabad,Onions,1 kg,224.08
+2026-09-17,Islamabad,Rice (IRRI-6/9),1 kg,178.64
+2026-09-17,Islamabad,Sugar,1 kg,150
+2026-09-17,Islamabad,Tomatoes,1 kg,224.88
+2026-09-17,Islamabad,Wheat flour,20 kg bag,2993.14
+2026-09-17,Peshawar,Cooking oil,5 litre tin,3090
+2026-09-17,Peshawar,Eggs (farm),1 dozen,273.03
+2026-09-17,Peshawar,Milk (fresh),1 litre,266.46
+2026-09-17,Peshawar,Onions,1 kg,221.98
+2026-09-17,Peshawar,Rice (IRRI-6/9),1 kg,130
+2026-09-17,Peshawar,Sugar,1 kg,149.95
+2026-09-17,Peshawar,Tomatoes,1 kg,217.23
+2026-09-17,Peshawar,Wheat flour,20 kg bag,2842.64
+2026-09-17,Quetta,Cooking oil,5 litre tin,3090
+2026-09-17,Quetta,Eggs (farm),1 dozen,254.82
+2026-09-17,Quetta,Milk (fresh),1 litre,220
+2026-09-17,Quetta,Onions,1 kg,154.7
+2026-09-17,Quetta,Rice (IRRI-6/9),1 kg,159.87
+2026-09-17,Quetta,Sugar,1 kg,145.5
+2026-09-17,Quetta,Tomatoes,1 kg,114.6
+2026-09-17,Quetta,Wheat flour,20 kg bag,2969.99
+2026-09-17,Multan,Cooking oil,5 litre tin,3090
+2026-09-17,Multan,Eggs (farm),1 dozen,234.95
+2026-09-17,Multan,Milk (fresh),1 litre,209.95
+2026-09-17,Multan,Onions,1 kg,199.78
+2026-09-17,Multan,Rice (IRRI-6/9),1 kg,140.92
+2026-09-17,Multan,Sugar,1 kg,140.55
+2026-09-17,Multan,Tomatoes,1 kg,170.82
+2026-09-17,Multan,Wheat flour,20 kg bag,2358.44
+2026-09-24,Karachi,Cooking oil,5 litre tin,3090
+2026-09-24,Karachi,Eggs (farm),1 dozen,262.69
+2026-09-24,Karachi,Milk (fresh),1 litre,240
+2026-09-24,Karachi,Onions,1 kg,179.94
+2026-09-24,Karachi,Rice (IRRI-6/9),1 kg,175.45
+2026-09-24,Karachi,Sugar,1 kg,148.16
+2026-09-24,Karachi,Tomatoes,1 kg,144.04
+2026-09-24,Karachi,Wheat flour,20 kg bag,3058.21
+2026-09-24,Lahore,Cooking oil,5 litre tin,3090
+2026-09-24,Lahore,Eggs (farm),1 dozen,259
+2026-09-24,Lahore,Milk (fresh),1 litre,212.79
+2026-09-24,Lahore,Onions,1 kg,195.05
+2026-09-24,Lahore,Rice (IRRI-6/9),1 kg,
+2026-09-24,Lahore,Sugar,1 kg,148.31
+2026-09-24,Lahore,Tomatoes,1 kg,163.79
+2026-09-24,Lahore,Wheat flour,20 kg bag,2218.86
+2026-09-24,Islamabad,Cooking oil,5 litre tin,3090
+2026-09-24,Islamabad,Eggs (farm),1 dozen,262.06
+2026-09-24,Islamabad,Milk (fresh),1 litre,256.56
+2026-09-24,Islamabad,Onions,1 kg,234.69
+2026-09-24,Islamabad,Rice (IRRI-6/9),1 kg,178.64
+2026-09-24,Islamabad,Sugar,1 kg,150
+2026-09-24,Islamabad,Tomatoes,1 kg,224.88
+2026-09-24,Islamabad,Wheat flour,20 kg bag,2993.14
+2026-09-24,Peshawar,Cooking oil,5 litre tin,3090
+2026-09-24,Peshawar,Eggs (farm),1 dozen,275.25
+2026-09-24,Peshawar,Milk (fresh),1 litre,266.46
+2026-09-24,Peshawar,Onions,1 kg,210.68
+2026-09-24,Peshawar,Rice (IRRI-6/9),1 kg,130
+2026-09-24,Peshawar,Sugar,1 kg,149.38
+2026-09-24,Peshawar,Tomatoes,1 kg,162.87
+2026-09-24,Peshawar,Wheat flour,20 kg bag,2874.52
+2026-09-24,Quetta,Cooking oil,5 litre tin,3090
+2026-09-24,Quetta,Eggs (farm),1 dozen,242.4
+2026-09-24,Quetta,Milk (fresh),1 litre,220
+2026-09-24,Quetta,Onions,1 kg,164.72
+2026-09-24,Quetta,Rice (IRRI-6/9),1 kg,159.87
+2026-09-24,Quetta,Sugar,1 kg,145.5
+2026-09-24,Quetta,Tomatoes,1 kg,104.56
+2026-09-24,Quetta,Wheat flour,20 kg bag,2939.99
+2026-09-24,Multan,Cooking oil,5 litre tin,3090
+2026-09-24,Multan,Eggs (farm),1 dozen,243.85
+2026-09-24,Multan,Milk (fresh),1 litre,209.95
+2026-09-24,Multan,Onions,1 kg,199.78
+2026-09-24,Multan,Rice (IRRI-6/9),1 kg,140.92
+2026-09-24,Multan,Sugar,1 kg,140.55
+2026-09-24,Multan,Tomatoes,1 kg,158.3
+2026-09-24,Multan,Wheat flour,20 kg bag,2358.44
+2026-10-01,Karachi,Cooking oil,5 litre tin,3090
+2026-10-01,Karachi,Eggs (farm),1 dozen,269.53
+2026-10-01,Karachi,Milk (fresh),1 litre,240
+2026-10-01,Karachi,Onions,1 kg,188.04
+2026-10-01,Karachi,Rice (IRRI-6/9),1 kg,175.45
+2026-10-01,Karachi,Sugar,1 kg,146.94
+2026-10-01,Karachi,Tomatoes,1 kg,150.14
+2026-10-01,Karachi,Wheat flour,20 kg bag,3029.26
+2026-10-01,Lahore,Cooking oil,5 litre tin,3090
+2026-10-01,Lahore,Eggs (farm),1 dozen,263.52
+2026-10-01,Lahore,Milk (fresh),1 litre,212.79
+2026-10-01,Lahore,Onions,1 kg,189.8
+2026-10-01,Lahore,Rice (IRRI-6/9),1 kg,
+2026-10-01,Lahore,Sugar,1 kg,146.88
+2026-10-01,Lahore,Tomatoes,1 kg,183.82
+2026-10-01,Lahore,Wheat flour,20 kg bag,2218.86
+2026-10-01,Islamabad,Cooking oil,5 litre tin,3090
+2026-10-01,Islamabad,Eggs (farm),1 dozen,257.46
+2026-10-01,Islamabad,Milk (fresh),1 litre,256.56
+2026-10-01,Islamabad,Onions,1 kg,242.59
+2026-10-01,Islamabad,Rice (IRRI-6/9),1 kg,178.64
+2026-10-01,Islamabad,Sugar,1 kg,150
+2026-10-01,Islamabad,Tomatoes,1 kg,207.78
+2026-10-01,Islamabad,Wheat flour,20 kg bag,2993.14
+2026-10-01,Peshawar,Cooking oil,5 litre tin,3090
+2026-10-01,Peshawar,Eggs (farm),1 dozen,276.5
+2026-10-01,Peshawar,Milk (fresh),1 litre,266.46
+2026-10-01,Peshawar,Onions,1 kg,204.33
+2026-10-01,Peshawar,Rice (IRRI-6/9),1 kg,132.16
+2026-10-01,Peshawar,Sugar,1 kg,146.08
+2026-10-01,Peshawar,Tomatoes,1 kg,153.04
+2026-10-01,Peshawar,Wheat flour,20 kg bag,2901.58
+2026-10-01,Quetta,Cooking oil,5 litre tin,3090
+2026-10-01,Quetta,Eggs (farm),1 dozen,251.57
+2026-10-01,Quetta,Milk (fresh),1 litre,220
+2026-10-01,Quetta,Onions,1 kg,144.68
+2026-10-01,Quetta,Rice (IRRI-6/9),1 kg,169.88
+2026-10-01,Quetta,Sugar,1 kg,145.5
+2026-10-01,Quetta,Tomatoes,1 kg,84.46
+2026-10-01,Quetta,Wheat flour,20 kg bag,2944.98
+2026-10-01,Multan,Cooking oil,5 litre tin,3090
+2026-10-01,Multan,Eggs (farm),1 dozen,252.19
+2026-10-01,Multan,Milk (fresh),1 litre,209.95
+2026-10-01,Multan,Onions,1 kg,199.78
+2026-10-01,Multan,Rice (IRRI-6/9),1 kg,140.92
+2026-10-01,Multan,Sugar,1 kg,140.55
+2026-10-01,Multan,Tomatoes,1 kg,154.29
+2026-10-01,Multan,Wheat flour,20 kg bag,2358.44
+2026-10-08,Karachi,Cooking oil,5 litre tin,3090
+2026-10-08,Karachi,Eggs (farm),1 dozen,269.84
+2026-10-08,Karachi,Milk (fresh),1 litre,240
+2026-10-08,Karachi,Onions,1 kg,189.66
+2026-10-08,Karachi,Rice (IRRI-6/9),1 kg,175.45
+2026-10-08,Karachi,Sugar,1 kg,145.38
+2026-10-08,Karachi,Tomatoes,1 kg,155.76
+2026-10-08,Karachi,Wheat flour,20 kg bag,3256.97
+2026-10-08,Lahore,Cooking oil,5 litre tin,3090
+2026-10-08,Lahore,Eggs (farm),1 dozen,264
+2026-10-08,Lahore,Milk (fresh),1 litre,212.79
+2026-10-08,Lahore,Onions,1 kg,199.35
+2026-10-08,Lahore,Rice (IRRI-6/9),1 kg,
+2026-10-08,Lahore,Sugar,1 kg,146.88
+2026-10-08,Lahore,Tomatoes,1 kg,194.86
+2026-10-08,Lahore,Wheat flour,20 kg bag,2218.86
+2026-10-08,Islamabad,Cooking oil,5 litre tin,3090
+2026-10-08,Islamabad,Eggs (farm),1 dozen,267.07
+2026-10-08,Islamabad,Milk (fresh),1 litre,256.56
+2026-10-08,Islamabad,Onions,1 kg,242.59
+2026-10-08,Islamabad,Rice (IRRI-6/9),1 kg,178.64
+2026-10-08,Islamabad,Sugar,1 kg,150
+2026-10-08,Islamabad,Tomatoes,1 kg,201.26
+2026-10-08,Islamabad,Wheat flour,20 kg bag,3364.33
+2026-10-08,Peshawar,Cooking oil,5 litre tin,3090
+2026-10-08,Peshawar,Eggs (farm),1 dozen,276.5
+2026-10-08,Peshawar,Milk (fresh),1 litre,266.46
+2026-10-08,Peshawar,Onions,1 kg,212.02
+2026-10-08,Peshawar,Rice (IRRI-6/9),1 kg,132.16
+2026-10-08,Peshawar,Sugar,1 kg,145.51
+2026-10-08,Peshawar,Tomatoes,1 kg,171.97
+2026-10-08,Peshawar,Wheat flour,20 kg bag,3170.61
+2026-10-08,Quetta,Cooking oil,5 litre tin,3090
+2026-10-08,Quetta,Eggs (farm),1 dozen,251.57
+2026-10-08,Quetta,Milk (fresh),1 litre,220
+2026-10-08,Quetta,Onions,1 kg,144.68
+2026-10-08,Quetta,Rice (IRRI-6/9),1 kg,169.88
+2026-10-08,Quetta,Sugar,1 kg,142.49
+2026-10-08,Quetta,Tomatoes,1 kg,94.51
+2026-10-08,Quetta,Wheat flour,20 kg bag,3014.98
+2026-10-08,Multan,Cooking oil,5 litre tin,3090
+2026-10-08,Multan,Eggs (farm),1 dozen,254.96
+2026-10-08,Multan,Milk (fresh),1 litre,209.95
+2026-10-08,Multan,Onions,1 kg,199.78
+2026-10-08,Multan,Rice (IRRI-6/9),1 kg,140.92
+2026-10-08,Multan,Sugar,1 kg,140.55
+2026-10-08,Multan,Tomatoes,1 kg,153.19
+2026-10-08,Multan,Wheat flour,20 kg bag,2396.65
+2026-10-15,Karachi,Cooking oil,5 litre tin,3090
+2026-10-15,Karachi,Eggs (farm),1 dozen,271.34
+2026-10-15,Karachi,Milk (fresh),1 litre,240
+2026-10-15,Karachi,Onions,1 kg,179.92
+2026-10-15,Karachi,Rice (IRRI-6/9),1 kg,175.45
+2026-10-15,Karachi,Sugar,1 kg,142.68
+2026-10-15,Karachi,Tomatoes,1 kg,100.12
+2026-10-15,Karachi,Wheat flour,20 kg bag,3412.18
+2026-10-15,Lahore,Cooking oil,5 litre tin,3090
+2026-10-15,Lahore,Eggs (farm),1 dozen,265
+2026-10-15,Lahore,Milk (fresh),1 litre,212.79
+2026-10-15,Lahore,Onions,1 kg,199.35
+2026-10-15,Lahore,Rice (IRRI-6/9),1 kg,
+2026-10-15,Lahore,Sugar,1 kg,146.88
+2026-10-15,Lahore,Tomatoes,1 kg,155.28
+2026-10-15,Lahore,Wheat flour,20 kg bag,2218.86
+2026-10-15,Islamabad,Cooking oil,5 litre tin,3090
+2026-10-15,Islamabad,Eggs (farm),1 dozen,268.74
+2026-10-15,Islamabad,Milk (fresh),1 litre,256.56
+2026-10-15,Islamabad,Onions,1 kg,217.91
+2026-10-15,Islamabad,Rice (IRRI-6/9),1 kg,178.64
+2026-10-15,Islamabad,Sugar,1 kg,150
+2026-10-15,Islamabad,Tomatoes,1 kg,196.19
+2026-10-15,Islamabad,Wheat flour,20 kg bag,3319.89
+2026-10-15,Peshawar,Cooking oil,5 litre tin,3090
+2026-10-15,Peshawar,Eggs (farm),1 dozen,277.7
+2026-10-15,Peshawar,Milk (fresh),1 litre,266.46
+2026-10-15,Peshawar,Onions,1 kg,212.02
+2026-10-15,Peshawar,Rice (IRRI-6/9),1 kg,132.16
+2026-10-15,Peshawar,Sugar,1 kg,144.38
+2026-10-15,Peshawar,Tomatoes,1 kg,145.4
+2026-10-15,Peshawar,Wheat flour,20 kg bag,3044.28
+2026-10-15,Quetta,Cooking oil,5 litre tin,3090
+2026-10-15,Quetta,Eggs (farm),1 dozen,271.58
+2026-10-15,Quetta,Milk (fresh),1 litre,220
+2026-10-15,Quetta,Onions,1 kg,134.66
+2026-10-15,Quetta,Rice (IRRI-6/9),1 kg,169.88
+2026-10-15,Quetta,Sugar,1 kg,139.49
+2026-10-15,Quetta,Tomatoes,1 kg,84.46
+2026-10-15,Quetta,Wheat flour,20 kg bag,3204.99
+2026-10-15,Multan,Cooking oil,5 litre tin,3090
+2026-10-15,Multan,Eggs (farm),1 dozen,252.74
+2026-10-15,Multan,Milk (fresh),1 litre,209.95
+2026-10-15,Multan,Onions,1 kg,197.67
+2026-10-15,Multan,Rice (IRRI-6/9),1 kg,140.92
+2026-10-15,Multan,Sugar,1 kg,140
+2026-10-15,Multan,Tomatoes,1 kg,124.18
+2026-10-15,Multan,Wheat flour,20 kg bag,2418.34
+2026-10-22,Karachi,Cooking oil,5 litre tin,3090
+2026-10-22,Karachi,Eggs (farm),1 dozen,273.45
+2026-10-22,Karachi,Milk (fresh),1 litre,240
+2026-10-22,Karachi,Onions,1 kg,175.79
+2026-10-22,Karachi,Rice (IRRI-6/9),1 kg,175.45
+2026-10-22,Karachi,Sugar,1 kg,142.21
+2026-10-22,Karachi,Tomatoes,1 kg,75.02
+2026-10-22,Karachi,Wheat flour,20 kg bag,3412.18
+2026-10-22,Lahore,Cooking oil,5 litre tin,3090
+2026-10-22,Lahore,Eggs (farm),1 dozen,267
+2026-10-22,Lahore,Milk (fresh),1 litre,212.79
+2026-10-22,Lahore,Onions,1 kg,199.35
+2026-10-22,Lahore,Rice (IRRI-6/9),1 kg,
+2026-10-22,Lahore,Sugar,1 kg,146.88
+2026-10-22,Lahore,Tomatoes,1 kg,106.72
+2026-10-22,Lahore,Wheat flour,20 kg bag,2477.84
+2026-10-22,Islamabad,Cooking oil,5 litre tin,3115
+2026-10-22,Islamabad,Eggs (farm),1 dozen,269.67
+2026-10-22,Islamabad,Milk (fresh),1 litre,256.56
+2026-10-22,Islamabad,Onions,1 kg,234.17
+2026-10-22,Islamabad,Rice (IRRI-6/9),1 kg,178.64
+2026-10-22,Islamabad,Sugar,1 kg,148.31
+2026-10-22,Islamabad,Tomatoes,1 kg,167.43
+2026-10-22,Islamabad,Wheat flour,20 kg bag,3286.54
+2026-10-22,Peshawar,Cooking oil,5 litre tin,3090
+2026-10-22,Peshawar,Eggs (farm),1 dozen,276.58
+2026-10-22,Peshawar,Milk (fresh),1 litre,266.46
+2026-10-22,Peshawar,Onions,1 kg,225.45
+2026-10-22,Peshawar,Rice (IRRI-6/9),1 kg,134.35
+2026-10-22,Peshawar,Sugar,1 kg,144.38
+2026-10-22,Peshawar,Tomatoes,1 kg,126.41
+2026-10-22,Peshawar,Wheat flour,20 kg bag,3038.96
+2026-10-22,Quetta,Cooking oil,5 litre tin,3090
+2026-10-22,Quetta,Eggs (farm),1 dozen,251.57
+2026-10-22,Quetta,Milk (fresh),1 litre,220
+2026-10-22,Quetta,Onions,1 kg,144.68
+2026-10-22,Quetta,Rice (IRRI-6/9),1 kg,169.88
+2026-10-22,Quetta,Sugar,1 kg,139.49
+2026-10-22,Quetta,Tomatoes,1 kg,94.51
+2026-10-22,Quetta,Wheat flour,20 kg bag,3164.99
+2026-10-22,Multan,Cooking oil,5 litre tin,3090
+2026-10-22,Multan,Eggs (farm),1 dozen,252.74
+2026-10-22,Multan,Milk (fresh),1 litre,209.95
+2026-10-22,Multan,Onions,1 kg,197.67
+2026-10-22,Multan,Rice (IRRI-6/9),1 kg,140.92
+2026-10-22,Multan,Sugar,1 kg,140
+2026-10-22,Multan,Tomatoes,1 kg,83.92
+2026-10-22,Multan,Wheat flour,20 kg bag,2418.34
